@@ -93,131 +93,258 @@ Deploying synthetic data generation loops at industrial scales introduces critic
 </div>
 
 >>>>>>> 57dc8a5204cd2a017370a55fc90cac1774a74690
-# Top Synthetic Data Generation Tools Ecosystem
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Privacy-Preserving Tabular Data, Synthetic Text & LLM Datasets, 3D/Computer Vision Simulation, Differential Privacy & Database Subsetting*  
-**Last updated: December 2026**
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Synthetic Data Generation**. These tools generate statistically representative, privacy-compliant synthetic datasets across tabular records, relational databases, time-series logs, LLM instruction corpora, and 3D computer vision scenes—enabling safe AI training, QA testing, and cross-border data sharing without exposing PII.
-
-**Examples** include Palantir Synthetic Data Generation, Mostly AI, Gretel.ai, Tonic.ai, Hazy, Synthesis AI, Parallel Domain, Rendered.ai, Datagen, and YData (the category leaders).
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for synthetic tabular & relational data generators, differential privacy frameworks, synthetic LLM/RAG dataset pipelines, 3D photorealistic simulation engines, and realistic fake/mock data libraries — ideal for AI/ML engineers, data privacy officers, QA architects, and computer vision researchers.
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-## Table of Contents
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
-
-## SaaS/Hosted Platforms
-
-- **[Palantir Foundry (Synthetic Data Generation & AIP)](https://palantir.com)**  
-  Enterprise data and AI platform enabling teams to generate realistic synthetic datasets, simulate operational scenarios, and test Ontology workflows safely without production PII.
-
-- **[Mostly AI](https://mostly.ai)**  
-  Enterprise synthetic data platform specializing in high-accuracy, privacy-safe tabular and multi-table relational synthetic data generation with differential privacy guarantees.
-
-- **[Gretel.ai](https://gretel.ai)**  
-  Developer-first synthetic data platform offering APIs and foundation models for generating tabular, time-series, and synthetic LLM/text datasets with built-in privacy filters.
-
-- **[Tonic.ai](https://tonic.ai)**  
-  Data mimicking and synthetic data platform for developers and AI teams, providing relational database de-identification, subsetting, and LLM test data generation.
-
-- **[Hazy (by SAS)](https://sas.com)**  
-  Enterprise synthetic data technology (acquired by SAS) built for financial services and regulated industries to generate statistically faithful, compliant tabular datasets.
-
-- **[Synthesis AI](https://synthesis.ai)**  
-  Synthetic data platform combining generative AI and VFX pipelines to produce photorealistic human-centric 3D datasets for computer vision models.
-
-- **[Parallel Domain](https://paralleldomain.com)**  
-  Synthetic data generation platform creating sensor-accurate 3D simulated worlds, LiDAR, and camera datasets for autonomous vehicles, drones, and robotics.
-
-- **[Rendered.ai](https://rendered.ai)**  
-  Platform-as-a-Service for physics-based synthetic data generation tailored to satellite imagery, SAR, medical imaging, and industrial computer vision.
-
-- **[Datagen](https://datagen.tech)**  
-  Self-service synthetic data platform generating controllable, high-variance 3D human faces, bodies, and indoor scenes for vision AI training.
-
-- **[YData (YData Fabric)](https://ydata.ai)**  
-  Data-centric AI platform uniting data quality profiling with privacy-preserving tabular and time-series synthetic data generation.
-
-## Open-Source GitHub Projects
-
-- **[SDV (Synthetic Data Vault)](https://github.com)**  
-  Leading open-source Python ecosystem (CTGAN, TVAE, GaussianCopula, HMA) for generating single-table, multi-table relational, and sequential synthetic data.
-
-- **[YData Synthetic](https://github.com)**  
-  Open-source library offering deep generative models (WGAN-GP, DoppelGANger, TimeGAN, CTGAN) for synthesizing tabular and multivariate time-series data.
-
-- **[SynthCity](https://github.com)**  
-  Comprehensive open-source library from the van der Schaar Lab benchmarking and generating synthetic tabular, time-series, and survival datasets with fairness and privacy metrics.
-
-- **[Gretel Synthetics](https://github.com)**  
-  Open-source Python package for generating privacy-preserving structured and unstructured text datasets using differential privacy and deep generative models.
-
-- **[MOSTLY AI Synthetic Data SDK (`mostlyai`)](https://github.com)**  
-  Open-source Python SDK for local, air-gapped generation of high-fidelity single-table and multi-table synthetic data with built-in quality assurance reports.
-
-- **[SmartNoise (OpenDP / Microsoft)](https://github.com)**  
-  Open-source differential privacy toolkit featuring differentially private synthetic data generators (MWEM, DP-CTGAN, PATE-CTGAN) for mathematically provable privacy.
-
-- **[Distilabel (Argilla)](https://github.com)**  
-  Open-source AI feedback and synthetic data framework for generating, curating, and scoring high-quality LLM instruction, preference (DPO), and RAG datasets.
-
-- **[Bonito](https://github.com)**  
-  Open-source library and model family for converting unannotated enterprise documents and raw text into task-specific synthetic instruction-tuning datasets.
-
-- **[DataDreamer](https://github.com)**  
-  Open-source Python library for prompting, chaining, and generating reproducible synthetic datasets and fine-tuning workflows with LLMs.
-
-- **[NeMo Curator (NVIDIA)](https://github.com)**  
-  Scalable open-source GPU-accelerated data curation and synthetic data generation toolkit for preparing large-scale pretraining and fine-tuning LLM corpora.
-
-- **[BlenderProc](https://github.com)**  
-  Modular open-source procedural Blender pipeline for generating photorealistic synthetic RGB, depth, normal, and segmentation datasets for computer vision.
-
-- **[Kubric (Google Research)](https://github.com)**  
-  Open-source Python framework interfacing with PyBullet and Blender to generate photorealistic multi-object video and 3D scene datasets with dense ground-truth annotations.
-
-- **[CARLA](https://github.com)**  
-  Leading open-source autonomous driving simulator providing realistic urban environments, weather control, and synthetic camera/LiDAR/radar sensor streams.
-
-- **[AirSim (Colosseum)](https://github.com)**  
-  Open-source simulator for drones, autonomous vehicles, and robotics built on Unreal Engine to capture synthetic multi-sensor telemetry and imagery.
-
-- **[Unity Perception](https://github.com)**  
-  Open-source Unity toolkit enabling domain randomization and automated ground-truth labeling (2D/3D bounding boxes, semantic segmentation) for synthetic vision data.
-
-- **[Faker](https://github.com)**  
-  Ubiquitous open-source Python library (with ports in JS, Ruby, PHP, Java, and Go) for generating localized realistic names, addresses, credit cards, and mock database records.
-
-- **[Mimesis](https://github.com)**  
-  High-performance open-source Python fake data generator supporting 30+ locales and structured schemas for fast test-database seeding.
-
-- **[Synthea](https://github.com)**  
-  Open-source synthetic patient population simulator generating realistic, longitudinal electronic health records (FHIR, C-CDA, CSV) without exposing real patient PHI.
-
-- **[Synner / Datanomicon / Neosync](https://github.com)**  
-  Open-source developer-first data anonymization and synthetic data orchestration platform for seeding staging databases and CI/CD pipelines safely.
-
-- **[Greenmask](https://github.com)**  
-  Open-source PostgreSQL database anonymization, subsetting, and synthetic data generation utility ensuring referential integrity for non-production environments.
-
-### Additional Strong Open-Source Options
-
-- **[Ragas (Synthetic Testset Generation)](https://github.com)** for automatically generating diverse, multi-hop synthetic question-answer evaluation datasets from documents for RAG pipelines.
-- **[DeepEval (Synthesizer)](https://github.com)** for open-source LLM evaluation featuring synthetic goldens generation with controllable evolution and context grounding.
-- **[AugLy (Meta)](https://github.com)** for multi-modal data augmentation across audio, image, text, and video to expand robustness training datasets.
-- **[Albumentations](https://github.com)** for fast, flexible open-source image augmentation pipelines generating synthetic visual variations for computer vision.
-- **[PostgreSQL Anonymizer](https://gitlab.com)** for declarative dynamic masking, fake data substitution, and static anonymization directly inside PostgreSQL.
-
-**Frameworks for building custom systems**: Combine **SDV** or **SynthCity** (privacy-preserving tabular & time-series synthesis), **SmartNoise** (differential privacy guarantees), **Distilabel + Ragas** (synthetic LLM & RAG evaluation datasets), **BlenderProc** (3D computer vision synthesis), and **Neosync** (staging database anonymization & subsetting) for a complete open-source Synthetic Data Generation ecosystem.
-
-## How to Contribute
-
-1. Fork the repo.
+## Top Synthetic Data Generation Tools Ecosystem
+
+
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+
+*Focused on Privacy-Preserving Tabular Data, Synthetic Text & LLM Datasets, 3D/Computer Vision Simulation, Differential Privacy & Database Subsetting*  
+
+**Last updated: December 2026**
+
+
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Synthetic Data Generation**. These tools generate statistically representative, privacy-compliant synthetic datasets across tabular records, relational databases, time-series logs, LLM instruction corpora, and 3D computer vision scenes—enabling safe AI training, QA testing, and cross-border data sharing without exposing PII.
+
+
+
+**Examples** include Palantir Synthetic Data Generation, Mostly AI, Gretel.ai, Tonic.ai, Hazy, Synthesis AI, Parallel Domain, Rendered.ai, Datagen, and YData (the category leaders).
+
+
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for synthetic tabular & relational data generators, differential privacy frameworks, synthetic LLM/RAG dataset pipelines, 3D photorealistic simulation engines, and realistic fake/mock data libraries — ideal for AI/ML engineers, data privacy officers, QA architects, and computer vision researchers.
+
+
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+
+
+## Table of Contents
+
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+
+- [Open-Source GitHub Projects](#open-source-github-projects)
+
+- [How to Contribute](#how-to-contribute)
+
+- [Disclaimer](#disclaimer)
+
+
+
+## SaaS/Hosted Platforms
+
+
+
+- **[Palantir Foundry (Synthetic Data Generation & AIP)](https://palantir.com)**  
+
+  Enterprise data and AI platform enabling teams to generate realistic synthetic datasets, simulate operational scenarios, and test Ontology workflows safely without production PII.
+
+
+
+- **[Mostly AI](https://mostly.ai)**  
+
+  Enterprise synthetic data platform specializing in high-accuracy, privacy-safe tabular and multi-table relational synthetic data generation with differential privacy guarantees.
+
+
+
+- **[Gretel.ai](https://gretel.ai)**  
+
+  Developer-first synthetic data platform offering APIs and foundation models for generating tabular, time-series, and synthetic LLM/text datasets with built-in privacy filters.
+
+
+
+- **[Tonic.ai](https://tonic.ai)**  
+
+  Data mimicking and synthetic data platform for developers and AI teams, providing relational database de-identification, subsetting, and LLM test data generation.
+
+
+
+- **[Hazy (by SAS)](https://sas.com)**  
+
+  Enterprise synthetic data technology (acquired by SAS) built for financial services and regulated industries to generate statistically faithful, compliant tabular datasets.
+
+
+
+- **[Synthesis AI](https://synthesis.ai)**  
+
+  Synthetic data platform combining generative AI and VFX pipelines to produce photorealistic human-centric 3D datasets for computer vision models.
+
+
+
+- **[Parallel Domain](https://paralleldomain.com)**  
+
+  Synthetic data generation platform creating sensor-accurate 3D simulated worlds, LiDAR, and camera datasets for autonomous vehicles, drones, and robotics.
+
+
+
+- **[Rendered.ai](https://rendered.ai)**  
+
+  Platform-as-a-Service for physics-based synthetic data generation tailored to satellite imagery, SAR, medical imaging, and industrial computer vision.
+
+
+
+- **[Datagen](https://datagen.tech)**  
+
+  Self-service synthetic data platform generating controllable, high-variance 3D human faces, bodies, and indoor scenes for vision AI training.
+
+
+
+- **[YData (YData Fabric)](https://ydata.ai)**  
+
+  Data-centric AI platform uniting data quality profiling with privacy-preserving tabular and time-series synthetic data generation.
+
+
+
+## Open-Source GitHub Projects
+
+
+
+- **[SDV (Synthetic Data Vault)](https://github.com)**  
+
+  Leading open-source Python ecosystem (CTGAN, TVAE, GaussianCopula, HMA) for generating single-table, multi-table relational, and sequential synthetic data.
+
+
+
+- **[YData Synthetic](https://github.com)**  
+
+  Open-source library offering deep generative models (WGAN-GP, DoppelGANger, TimeGAN, CTGAN) for synthesizing tabular and multivariate time-series data.
+
+
+
+- **[SynthCity](https://github.com)**  
+
+  Comprehensive open-source library from the van der Schaar Lab benchmarking and generating synthetic tabular, time-series, and survival datasets with fairness and privacy metrics.
+
+
+
+- **[Gretel Synthetics](https://github.com)**  
+
+  Open-source Python package for generating privacy-preserving structured and unstructured text datasets using differential privacy and deep generative models.
+
+
+
+- **[MOSTLY AI Synthetic Data SDK (`mostlyai`)](https://github.com)**  
+
+  Open-source Python SDK for local, air-gapped generation of high-fidelity single-table and multi-table synthetic data with built-in quality assurance reports.
+
+
+
+- **[SmartNoise (OpenDP / Microsoft)](https://github.com)**  
+
+  Open-source differential privacy toolkit featuring differentially private synthetic data generators (MWEM, DP-CTGAN, PATE-CTGAN) for mathematically provable privacy.
+
+
+
+- **[Distilabel (Argilla)](https://github.com)**  
+
+  Open-source AI feedback and synthetic data framework for generating, curating, and scoring high-quality LLM instruction, preference (DPO), and RAG datasets.
+
+
+
+- **[Bonito](https://github.com)**  
+
+  Open-source library and model family for converting unannotated enterprise documents and raw text into task-specific synthetic instruction-tuning datasets.
+
+
+
+- **[DataDreamer](https://github.com)**  
+
+  Open-source Python library for prompting, chaining, and generating reproducible synthetic datasets and fine-tuning workflows with LLMs.
+
+
+
+- **[NeMo Curator (NVIDIA)](https://github.com)**  
+
+  Scalable open-source GPU-accelerated data curation and synthetic data generation toolkit for preparing large-scale pretraining and fine-tuning LLM corpora.
+
+
+
+- **[BlenderProc](https://github.com)**  
+
+  Modular open-source procedural Blender pipeline for generating photorealistic synthetic RGB, depth, normal, and segmentation datasets for computer vision.
+
+
+
+- **[Kubric (Google Research)](https://github.com)**  
+
+  Open-source Python framework interfacing with PyBullet and Blender to generate photorealistic multi-object video and 3D scene datasets with dense ground-truth annotations.
+
+
+
+- **[CARLA](https://github.com)**  
+
+  Leading open-source autonomous driving simulator providing realistic urban environments, weather control, and synthetic camera/LiDAR/radar sensor streams.
+
+
+
+- **[AirSim (Colosseum)](https://github.com)**  
+
+  Open-source simulator for drones, autonomous vehicles, and robotics built on Unreal Engine to capture synthetic multi-sensor telemetry and imagery.
+
+
+
+- **[Unity Perception](https://github.com)**  
+
+  Open-source Unity toolkit enabling domain randomization and automated ground-truth labeling (2D/3D bounding boxes, semantic segmentation) for synthetic vision data.
+
+
+
+- **[Faker](https://github.com)**  
+
+  Ubiquitous open-source Python library (with ports in JS, Ruby, PHP, Java, and Go) for generating localized realistic names, addresses, credit cards, and mock database records.
+
+
+
+- **[Mimesis](https://github.com)**  
+
+  High-performance open-source Python fake data generator supporting 30+ locales and structured schemas for fast test-database seeding.
+
+
+
+- **[Synthea](https://github.com)**  
+
+  Open-source synthetic patient population simulator generating realistic, longitudinal electronic health records (FHIR, C-CDA, CSV) without exposing real patient PHI.
+
+
+
+- **[Synner / Datanomicon / Neosync](https://github.com)**  
+
+  Open-source developer-first data anonymization and synthetic data orchestration platform for seeding staging databases and CI/CD pipelines safely.
+
+
+
+- **[Greenmask](https://github.com)**  
+
+  Open-source PostgreSQL database anonymization, subsetting, and synthetic data generation utility ensuring referential integrity for non-production environments.
+
+
+
+### Additional Strong Open-Source Options
+
+
+
+- **[Ragas (Synthetic Testset Generation)](https://github.com)** for automatically generating diverse, multi-hop synthetic question-answer evaluation datasets from documents for RAG pipelines.
+
+- **[DeepEval (Synthesizer)](https://github.com)** for open-source LLM evaluation featuring synthetic goldens generation with controllable evolution and context grounding.
+
+- **[AugLy (Meta)](https://github.com)** for multi-modal data augmentation across audio, image, text, and video to expand robustness training datasets.
+
+- **[Albumentations](https://github.com)** for fast, flexible open-source image augmentation pipelines generating synthetic visual variations for computer vision.
+
+- **[PostgreSQL Anonymizer](https://gitlab.com)** for declarative dynamic masking, fake data substitution, and static anonymization directly inside PostgreSQL.
+
+
+
+**Frameworks for building custom systems**: Combine **SDV** or **SynthCity** (privacy-preserving tabular & time-series synthesis), **SmartNoise** (differential privacy guarantees), **Distilabel + Ragas** (synthetic LLM & RAG evaluation datasets), **BlenderProc** (3D computer vision synthesis), and **Neosync** (staging database anonymization & subsetting) for a complete open-source Synthetic Data Generation ecosystem.
+
+
+
+## How to Contribute
+
+
+
+1. Fork the repo.
+
 2. Add/edit entries in `README.md` (follow existing format).
