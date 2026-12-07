@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a><a href="https://github.com/ishandutta2007/Awesome-Synthetic-Data-Generation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Synthetic-Data-Generation?style=flat-square" alt="GitHub Stars"/></a><a href="LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Synthetic-Data-Generation?style=flat-square" alt="License"/></a><a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a><a href="https://github.com/ishandutta2007/Awesome-Synthetic-Data-Generation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Synthetic-Data-Generation?style=flat-square" alt="GitHub_Stars"/></a><a href="LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Synthetic-Data-Generation?style=flat-square" alt="License"/></a><a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 ## 🔮 Synthetic Data Generation: Evolution, Variants, Types, & Applications
@@ -154,85 +154,85 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## 💻 Open-Source GitHub Projects
 
-- **[DeepEval (Synthesizer)](https://github.com/confident-ai/deepeval)** [![GitHub stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=social&color=white)](https://github.com/confident-ai/deepeval/stargazers)  
+- **[DeepEval (Synthesizer)](https://github.com/confident-ai/deepeval)** [![GitHub_Stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=social&color=white)](https://github.com/confident-ai/deepeval/stargazers)  
   Open-source LLM evaluation framework featuring synthetic goldens generation with controllable evolution and context grounding.
 
-- **[Faker (Python)](https://github.com/joke2k/faker)** [![GitHub stars](https://img.shields.io/github/stars/joke2k/faker?style=social&color=white)](https://github.com/joke2k/faker/stargazers)  
+- **[Faker (Python)](https://github.com/joke2k/faker)** [![GitHub_Stars](https://img.shields.io/github/stars/joke2k/faker?style=social&color=white)](https://github.com/joke2k/faker/stargazers)  
   Ubiquitous open-source Python library for generating localized realistic names, addresses, credit cards, and mock database records.
 
-- **[Ragas (Synthetic Testset Generation)](https://github.com/explodinggradients/ragas)** [![GitHub stars](https://img.shields.io/github/stars/explodinggradients/ragas?style=social&color=white)](https://github.com/explodinggradients/ragas/stargazers)  
+- **[Ragas (Synthetic Testset Generation)](https://github.com/explodinggradients/ragas)** [![GitHub_Stars](https://img.shields.io/github/stars/explodinggradients/ragas?style=social&color=white)](https://github.com/explodinggradients/ragas/stargazers)  
   Open-source framework for automatically generating diverse, multi-hop synthetic question-answer evaluation datasets from documents for RAG pipelines.
 
-- **[Faker.js](https://github.com/faker-js/faker)** [![GitHub stars](https://img.shields.io/github/stars/faker-js/faker?style=social&color=white)](https://github.com/faker-js/faker/stargazers)  
+- **[Faker.js](https://github.com/faker-js/faker)** [![GitHub_Stars](https://img.shields.io/github/stars/faker-js/faker?style=social&color=white)](https://github.com/faker-js/faker/stargazers)  
   Massive open-source JavaScript/TypeScript library for generating massive amounts of fake (but realistic) data for testing and development.
 
-- **[Albumentations](https://github.com/albumentations-team/albumentations)** [![GitHub stars](https://img.shields.io/github/stars/albumentations-team/albumentations?style=social&color=white)](https://github.com/albumentations-team/albumentations/stargazers)  
+- **[Albumentations](https://github.com/albumentations-team/albumentations)** [![GitHub_Stars](https://img.shields.io/github/stars/albumentations-team/albumentations?style=social&color=white)](https://github.com/albumentations-team/albumentations/stargazers)  
   Fast, flexible open-source image augmentation library generating synthetic visual variations for computer vision.
 
-- **[CARLA](https://github.com/carla-simulator/carla)** [![GitHub stars](https://img.shields.io/github/stars/carla-simulator/carla?style=social&color=white)](https://github.com/carla-simulator/carla/stargazers)  
+- **[CARLA](https://github.com/carla-simulator/carla)** [![GitHub_Stars](https://img.shields.io/github/stars/carla-simulator/carla?style=social&color=white)](https://github.com/carla-simulator/carla/stargazers)  
   Leading open-source autonomous driving simulator providing realistic urban environments, weather control, and synthetic camera/LiDAR/radar sensor streams.
 
-- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
   Open-source context-aware PII detection, anonymization, and synthetic data replacement engine for text and images.
 
-- **[AugLy (Meta)](https://github.com/facebookresearch/AugLy)** [![GitHub stars](https://img.shields.io/github/stars/facebookresearch/AugLy?style=social&color=white)](https://github.com/facebookresearch/AugLy/stargazers)  
+- **[AugLy (Meta)](https://github.com/facebookresearch/AugLy)** [![GitHub_Stars](https://img.shields.io/github/stars/facebookresearch/AugLy?style=social&color=white)](https://github.com/facebookresearch/AugLy/stargazers)  
   Multi-modal data augmentation library across audio, image, text, and video to expand robustness training datasets.
 
-- **[Mimesis](https://github.com/lk-geimfari/mimesis)** [![GitHub stars](https://img.shields.io/github/stars/lk-geimfari/mimesis?style=social&color=white)](https://github.com/lk-geimfari/mimesis/stargazers)  
+- **[Mimesis](https://github.com/lk-geimfari/mimesis)** [![GitHub_Stars](https://img.shields.io/github/stars/lk-geimfari/mimesis?style=social&color=white)](https://github.com/lk-geimfari/mimesis/stargazers)  
   High-performance open-source Python fake data generator supporting 30+ locales and structured schemas for fast test-database seeding.
 
-- **[Neosync](https://github.com/nucleuscloud/neosync)** [![GitHub stars](https://img.shields.io/github/stars/nucleuscloud/neosync?style=social&color=white)](https://github.com/nucleuscloud/neosync/stargazers)  
+- **[Neosync](https://github.com/nucleuscloud/neosync)** [![GitHub_Stars](https://img.shields.io/github/stars/nucleuscloud/neosync?style=social&color=white)](https://github.com/nucleuscloud/neosync/stargazers)  
   Open-source developer-first data anonymization and synthetic data orchestration platform for seeding staging databases and CI/CD pipelines safely.
 
-- **[BlenderProc](https://github.com/DLR-RM/BlenderProc)** [![GitHub stars](https://img.shields.io/github/stars/DLR-RM/BlenderProc?style=social&color=white)](https://github.com/DLR-RM/BlenderProc/stargazers)  
+- **[BlenderProc](https://github.com/DLR-RM/BlenderProc)** [![GitHub_Stars](https://img.shields.io/github/stars/DLR-RM/BlenderProc?style=social&color=white)](https://github.com/DLR-RM/BlenderProc/stargazers)  
   Modular open-source procedural Blender pipeline for generating photorealistic synthetic RGB, depth, normal, and segmentation datasets for computer vision.
 
-- **[SDV (Synthetic Data Vault)](https://github.com/sdv-dev/SDV)** [![GitHub stars](https://img.shields.io/github/stars/sdv-dev/SDV?style=social&color=white)](https://github.com/sdv-dev/SDV/stargazers)  
+- **[SDV (Synthetic Data Vault)](https://github.com/sdv-dev/SDV)** [![GitHub_Stars](https://img.shields.io/github/stars/sdv-dev/SDV?style=social&color=white)](https://github.com/sdv-dev/SDV/stargazers)  
   Leading open-source Python ecosystem (CTGAN, TVAE, GaussianCopula, HMA) for generating single-table, multi-table relational, and sequential synthetic data.
 
-- **[Synthea](https://github.com/synthetichealth/synthea)** [![GitHub stars](https://img.shields.io/github/stars/synthetichealth/synthea?style=social&color=white)](https://github.com/synthetichealth/synthea/stargazers)  
+- **[Synthea](https://github.com/synthetichealth/synthea)** [![GitHub_Stars](https://img.shields.io/github/stars/synthetichealth/synthea?style=social&color=white)](https://github.com/synthetichealth/synthea/stargazers)  
   Open-source synthetic patient population simulator generating realistic, longitudinal electronic health records (FHIR, C-CDA, CSV) without exposing real patient PHI.
 
-- **[Distilabel (Argilla)](https://github.com/argilla-io/distilabel)** [![GitHub stars](https://img.shields.io/github/stars/argilla-io/distilabel?style=social&color=white)](https://github.com/argilla-io/distilabel/stargazers)  
+- **[Distilabel (Argilla)](https://github.com/argilla-io/distilabel)** [![GitHub_Stars](https://img.shields.io/github/stars/argilla-io/distilabel?style=social&color=white)](https://github.com/argilla-io/distilabel/stargazers)  
   Open-source AI feedback and synthetic data framework for generating, curating, and scoring high-quality LLM instruction, preference (DPO), and RAG datasets.
 
-- **[Kubric (Google Research)](https://github.com/google-research/kubric)** [![GitHub stars](https://img.shields.io/github/stars/google-research/kubric?style=social&color=white)](https://github.com/google-research/kubric/stargazers)  
+- **[Kubric (Google Research)](https://github.com/google-research/kubric)** [![GitHub_Stars](https://img.shields.io/github/stars/google-research/kubric?style=social&color=white)](https://github.com/google-research/kubric/stargazers)  
   Open-source Python framework interfacing with PyBullet and Blender to generate photorealistic multi-object video and 3D scene datasets with dense ground-truth annotations.
 
-- **[NeMo Curator (NVIDIA)](https://github.com/NVIDIA/NeMo-Curator)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Curator?style=social&color=white)](https://github.com/NVIDIA/NeMo-Curator/stargazers)  
+- **[NeMo Curator (NVIDIA)](https://github.com/NVIDIA/NeMo-Curator)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Curator?style=social&color=white)](https://github.com/NVIDIA/NeMo-Curator/stargazers)  
   Scalable open-source GPU-accelerated data curation and synthetic data generation toolkit for preparing large-scale pretraining and fine-tuning LLM corpora.
 
-- **[Greenmask](https://github.com/GreenmaskIO/greenmask)** [![GitHub stars](https://img.shields.io/github/stars/GreenmaskIO/greenmask?style=social&color=white)](https://github.com/GreenmaskIO/greenmask/stargazers)  
+- **[Greenmask](https://github.com/GreenmaskIO/greenmask)** [![GitHub_Stars](https://img.shields.io/github/stars/GreenmaskIO/greenmask?style=social&color=white)](https://github.com/GreenmaskIO/greenmask/stargazers)  
   Open-source PostgreSQL database anonymization, subsetting, and synthetic data generation utility ensuring referential integrity for non-production environments.
 
-- **[YData Synthetic](https://github.com/ydataai/ydata-synthetic)** [![GitHub stars](https://img.shields.io/github/stars/ydataai/ydata-synthetic?style=social&color=white)](https://github.com/ydataai/ydata-synthetic/stargazers)  
+- **[YData Synthetic](https://github.com/ydataai/ydata-synthetic)** [![GitHub_Stars](https://img.shields.io/github/stars/ydataai/ydata-synthetic?style=social&color=white)](https://github.com/ydataai/ydata-synthetic/stargazers)  
   Open-source library offering deep generative models (WGAN-GP, DoppelGANger, TimeGAN, CTGAN) for synthesizing tabular and multivariate time-series data.
 
-- **[CTGAN](https://github.com/sdv-dev/CTGAN)** [![GitHub stars](https://img.shields.io/github/stars/sdv-dev/CTGAN?style=social&color=white)](https://github.com/sdv-dev/CTGAN/stargazers)  
+- **[CTGAN](https://github.com/sdv-dev/CTGAN)** [![GitHub_Stars](https://img.shields.io/github/stars/sdv-dev/CTGAN?style=social&color=white)](https://github.com/sdv-dev/CTGAN/stargazers)  
   Open-source conditional tabular GANs and TVAE implementation for modeling and sampling complex tabular data distributions.
 
-- **[DataDreamer](https://github.com/datadreamer-dev/DataDreamer)** [![GitHub stars](https://img.shields.io/github/stars/datadreamer-dev/DataDreamer?style=social&color=white)](https://github.com/datadreamer-dev/DataDreamer/stargazers)  
+- **[DataDreamer](https://github.com/datadreamer-dev/DataDreamer)** [![GitHub_Stars](https://img.shields.io/github/stars/datadreamer-dev/DataDreamer?style=social&color=white)](https://github.com/datadreamer-dev/DataDreamer/stargazers)  
   Open-source Python library for prompting, chaining, and generating reproducible synthetic datasets and fine-tuning workflows with LLMs.
 
-- **[Unity Perception](https://github.com/Unity-Technologies/com.unity.perception)** [![GitHub stars](https://img.shields.io/github/stars/Unity-Technologies/com.unity.perception?style=social&color=white)](https://github.com/Unity-Technologies/com.unity.perception/stargazers)  
+- **[Unity Perception](https://github.com/Unity-Technologies/com.unity.perception)** [![GitHub_Stars](https://img.shields.io/github/stars/Unity-Technologies/com.unity.perception?style=social&color=white)](https://github.com/Unity-Technologies/com.unity.perception/stargazers)  
   Open-source Unity toolkit enabling domain randomization and automated ground-truth labeling (2D/3D bounding boxes, semantic segmentation) for synthetic vision data.
 
-- **[Bonito](https://github.com/BatsResearch/bonito)** [![GitHub stars](https://img.shields.io/github/stars/BatsResearch/bonito?style=social&color=white)](https://github.com/BatsResearch/bonito/stargazers)  
+- **[Bonito](https://github.com/BatsResearch/bonito)** [![GitHub_Stars](https://img.shields.io/github/stars/BatsResearch/bonito?style=social&color=white)](https://github.com/BatsResearch/bonito/stargazers)  
   Open-source library and model family for converting unannotated enterprise documents and raw text into task-specific synthetic instruction-tuning datasets.
 
-- **[MOSTLY AI Synthetic Data SDK (`mostlyai`)](https://github.com/mostly-ai/mostlyai)** [![GitHub stars](https://img.shields.io/github/stars/mostly-ai/mostlyai?style=social&color=white)](https://github.com/mostly-ai/mostlyai/stargazers)  
+- **[MOSTLY AI Synthetic Data SDK (`mostlyai`)](https://github.com/mostly-ai/mostlyai)** [![GitHub_Stars](https://img.shields.io/github/stars/mostly-ai/mostlyai?style=social&color=white)](https://github.com/mostly-ai/mostlyai/stargazers)  
   Open-source Python SDK for local, air-gapped generation of high-fidelity single-table and multi-table synthetic data with built-in quality assurance reports.
 
-- **[SynthCity](https://github.com/vanderschaarlab/synthcity)** [![GitHub stars](https://img.shields.io/github/stars/vanderschaarlab/synthcity?style=social&color=white)](https://github.com/vanderschaarlab/synthcity/stargazers)  
+- **[SynthCity](https://github.com/vanderschaarlab/synthcity)** [![GitHub_Stars](https://img.shields.io/github/stars/vanderschaarlab/synthcity?style=social&color=white)](https://github.com/vanderschaarlab/synthcity/stargazers)  
   Comprehensive open-source library from the van der Schaar Lab benchmarking and generating synthetic tabular, time-series, and survival datasets with fairness and privacy metrics.
 
-- **[Gretel Synthetics](https://github.com/gretelai/gretel-synthetics)** [![GitHub stars](https://img.shields.io/github/stars/gretelai/gretel-synthetics?style=social&color=white)](https://github.com/gretelai/gretel-synthetics/stargazers)  
+- **[Gretel Synthetics](https://github.com/gretelai/gretel-synthetics)** [![GitHub_Stars](https://img.shields.io/github/stars/gretelai/gretel-synthetics?style=social&color=white)](https://github.com/gretelai/gretel-synthetics/stargazers)  
   Open-source Python package for generating privacy-preserving structured and unstructured text datasets using differential privacy and deep generative models.
 
-- **[AirSim (Colosseum)](https://github.com/CodexLabsLLC/Colosseum)** [![GitHub stars](https://img.shields.io/github/stars/CodexLabsLLC/Colosseum?style=social&color=white)](https://github.com/CodexLabsLLC/Colosseum/stargazers)  
+- **[AirSim (Colosseum)](https://github.com/CodexLabsLLC/Colosseum)** [![GitHub_Stars](https://img.shields.io/github/stars/CodexLabsLLC/Colosseum?style=social&color=white)](https://github.com/CodexLabsLLC/Colosseum/stargazers)  
   Open-source simulator for drones, autonomous vehicles, and robotics built on Unreal Engine to capture synthetic multi-sensor telemetry and imagery.
 
-- **[SmartNoise (OpenDP / Microsoft)](https://github.com/opendp/smartnoise-sdk)** [![GitHub stars](https://img.shields.io/github/stars/opendp/smartnoise-sdk?style=social&color=white)](https://github.com/opendp/smartnoise-sdk/stargazers)  
+- **[SmartNoise (OpenDP / Microsoft)](https://github.com/opendp/smartnoise-sdk)** [![GitHub_Stars](https://img.shields.io/github/stars/opendp/smartnoise-sdk?style=social&color=white)](https://github.com/opendp/smartnoise-sdk/stargazers)  
   Open-source differential privacy toolkit featuring differentially private synthetic data generators (MWEM, DP-CTGAN, PATE-CTGAN) for mathematically provable privacy.
 
 ### 🧩 Additional Non-GitHub Open-Source Options
