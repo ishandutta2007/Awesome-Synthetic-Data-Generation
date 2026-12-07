@@ -1,7 +1,4 @@
-# Awesome-Synthetic-Data-Generation
-
-<<<<<<< HEAD
-=======
+# 🚀 Awesome-Synthetic-Data-Generation
 <p align="center">
   <img src="assets/banner.svg" alt="Awesome Synthetic Data Banner" width="100%">
 </p>
@@ -92,8 +89,26 @@ Deploying synthetic data generation loops at industrial scales introduces critic
 </a>
 </div>
 
->>>>>>> 57dc8a5204cd2a017370a55fc90cac1774a74690
-## Top Synthetic Data Generation Tools Ecosystem
+## 🌐 Sector Overview & Market Dynamics
+
+The global **Synthetic Data Generation** market is valued at approximately **$710M–$791M in 2026** (up from ~$510M–$604M in 2025) and is projected to grow at a **31%–39% CAGR** through the early 2030s, driven by strict data privacy regulations (GDPR, HIPAA) and the AI "Data Wall" for LLM and computer vision training.
+
+The sector is **moderately fragmented with emerging consolidation**: no single vendor holds a winner-take-all monopoly, as specialized leaders compete across distinct modalities (tabular/relational data, LLM instruction corpora, and 3D/sensor simulation), while major tech and consulting giants (e.g., NVIDIA acquiring Gretel.ai, SAS acquiring Hazy, KPMG acquiring YData) are actively acquiring pure-play innovators.
+
+## 🏢 SaaS/Hosted Platforms
+
+| Platform | Description | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palantir Foundry (AIP)](https://palantir.com)** | Enterprise data and AI platform enabling teams to generate realistic synthetic datasets, simulate operational scenarios, and test Ontology workflows safely without production PII. | ~$150,000/yr (Enterprise contract) | 14-day guided developer/enterprise trial (capped workspace) | ~$2.8B+ annual revenue (Public: PLTR) |
+| **[Hazy (by SAS)](https://sas.com)** | Enterprise synthetic data technology (acquired by SAS) built for financial services and regulated industries to generate statistically faithful, compliant tabular datasets. | ~$50,000/yr (Enterprise SAS Viya add-on) | 14-day SAS Viya cloud trial (limited compute & rows) | ~$3.0B+ parent revenue (Acquired by SAS) |
+| **[Gretel.ai](https://gretel.ai)** | Developer-first synthetic data platform offering APIs and foundation models for generating tabular, time-series, and synthetic LLM/text datasets with built-in privacy filters. | $0.00 (Pay-as-you-go; Pro from ~$250/mo) | Free Developer Tier: 5,000 credits/mo (no credit card required) | ~$335M+ valuation / ~$15M ARR (Acquired by NVIDIA) |
+| **[Datagen](https://datagen.tech)** | Self-service synthetic data platform generating controllable, high-variance 3D human faces, bodies, and indoor scenes for vision AI training. | ~$500/mo (DGU consumption-based) | 14-day self-service trial with limited Data Generation Units (DGUs) | $70M+ total VC funding (Series B) |
+| **[Tonic.ai](https://tonic.ai)** | Data mimicking and synthetic data platform for developers and AI teams, providing relational database de-identification, subsetting, and LLM test data generation. | ~$18,000/yr (1–3 data sources) | Free Sandbox / 14-day trial (up to 100k rows / 1 DB) | $45M total funding / ~$18M ARR |
+| **[Parallel Domain](https://paralleldomain.com)** | Synthetic data generation platform creating sensor-accurate 3D simulated worlds, LiDAR, and camera datasets for autonomous vehicles, drones, and robotics. | ~$25,000/yr (API/SDK data-as-a-service) | 14-day evaluation sandbox (sample scenes & limited frames) | $44M+ total VC funding |
+| **[Mostly AI](https://mostly.ai)** | Enterprise synthetic data platform specializing in high-accuracy, privacy-safe tabular and multi-table relational synthetic data generation with differential privacy guarantees. | ~$25,000/yr (Enterprise; Cloud Pro ~$49/mo) | Free Forever Cloud Tier: up to 100,000 rows/day & 2 tables | ~$25M+ total VC funding |
+| **[Synthesis AI](https://synthesis.ai)** | Synthetic data platform combining generative AI and VFX pipelines to produce photorealistic human-centric 3D datasets for computer vision models. | ~$20,000/yr (Enterprise API/pipeline) | 14-day pilot trial with sample 3D human datasets | $25.4M total VC funding (Series A) |
+| **[YData (YData Fabric)](https://ydata.ai)** | Data-centric AI platform uniting data quality profiling with privacy-preserving tabular and time-series synthetic data generation. | ~$490/mo (Team/Azure Marketplace) | Free Forever Community Tier: 1 workspace, up to 50k rows | ~$3M ARR (Acquired by KPMG) |
+| **[Rendered.ai](https://rendered.ai)** | Platform-as-a-Service for physics-based synthetic data generation tailored to satellite imagery, SAR, medical imaging, and industrial computer vision. | ~$1,000/mo (PaaS subscription) | 14-day free trial (1 channel, limited render hours) | $6M Seed funding |
 
 
 
@@ -133,207 +148,96 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
 
 
 
-- **[Palantir Foundry (Synthetic Data Generation & AIP)](https://palantir.com)**  
 
-  Enterprise data and AI platform enabling teams to generate realistic synthetic datasets, simulate operational scenarios, and test Ontology workflows safely without production PII.
+## 💻 Open-Source GitHub Projects
 
+- **[DeepEval (Synthesizer)](https://github.com/confident-ai/deepeval)** [![GitHub stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=social&color=white)](https://github.com/confident-ai/deepeval/stargazers)  
+  Open-source LLM evaluation framework featuring synthetic goldens generation with controllable evolution and context grounding.
 
+- **[Faker (Python)](https://github.com/joke2k/faker)** [![GitHub stars](https://img.shields.io/github/stars/joke2k/faker?style=social&color=white)](https://github.com/joke2k/faker/stargazers)  
+  Ubiquitous open-source Python library for generating localized realistic names, addresses, credit cards, and mock database records.
 
-- **[Mostly AI](https://mostly.ai)**  
+- **[Ragas (Synthetic Testset Generation)](https://github.com/explodinggradients/ragas)** [![GitHub stars](https://img.shields.io/github/stars/explodinggradients/ragas?style=social&color=white)](https://github.com/explodinggradients/ragas/stargazers)  
+  Open-source framework for automatically generating diverse, multi-hop synthetic question-answer evaluation datasets from documents for RAG pipelines.
 
-  Enterprise synthetic data platform specializing in high-accuracy, privacy-safe tabular and multi-table relational synthetic data generation with differential privacy guarantees.
+- **[Faker.js](https://github.com/faker-js/faker)** [![GitHub stars](https://img.shields.io/github/stars/faker-js/faker?style=social&color=white)](https://github.com/faker-js/faker/stargazers)  
+  Massive open-source JavaScript/TypeScript library for generating massive amounts of fake (but realistic) data for testing and development.
 
+- **[Albumentations](https://github.com/albumentations-team/albumentations)** [![GitHub stars](https://img.shields.io/github/stars/albumentations-team/albumentations?style=social&color=white)](https://github.com/albumentations-team/albumentations/stargazers)  
+  Fast, flexible open-source image augmentation library generating synthetic visual variations for computer vision.
 
-
-- **[Gretel.ai](https://gretel.ai)**  
-
-  Developer-first synthetic data platform offering APIs and foundation models for generating tabular, time-series, and synthetic LLM/text datasets with built-in privacy filters.
-
-
-
-- **[Tonic.ai](https://tonic.ai)**  
-
-  Data mimicking and synthetic data platform for developers and AI teams, providing relational database de-identification, subsetting, and LLM test data generation.
-
-
-
-- **[Hazy (by SAS)](https://sas.com)**  
-
-  Enterprise synthetic data technology (acquired by SAS) built for financial services and regulated industries to generate statistically faithful, compliant tabular datasets.
-
-
-
-- **[Synthesis AI](https://synthesis.ai)**  
-
-  Synthetic data platform combining generative AI and VFX pipelines to produce photorealistic human-centric 3D datasets for computer vision models.
-
-
-
-- **[Parallel Domain](https://paralleldomain.com)**  
-
-  Synthetic data generation platform creating sensor-accurate 3D simulated worlds, LiDAR, and camera datasets for autonomous vehicles, drones, and robotics.
-
-
-
-- **[Rendered.ai](https://rendered.ai)**  
-
-  Platform-as-a-Service for physics-based synthetic data generation tailored to satellite imagery, SAR, medical imaging, and industrial computer vision.
-
-
-
-- **[Datagen](https://datagen.tech)**  
-
-  Self-service synthetic data platform generating controllable, high-variance 3D human faces, bodies, and indoor scenes for vision AI training.
-
-
-
-- **[YData (YData Fabric)](https://ydata.ai)**  
-
-  Data-centric AI platform uniting data quality profiling with privacy-preserving tabular and time-series synthetic data generation.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[SDV (Synthetic Data Vault)](https://github.com)**  
-
-  Leading open-source Python ecosystem (CTGAN, TVAE, GaussianCopula, HMA) for generating single-table, multi-table relational, and sequential synthetic data.
-
-
-
-- **[YData Synthetic](https://github.com)**  
-
-  Open-source library offering deep generative models (WGAN-GP, DoppelGANger, TimeGAN, CTGAN) for synthesizing tabular and multivariate time-series data.
-
-
-
-- **[SynthCity](https://github.com)**  
-
-  Comprehensive open-source library from the van der Schaar Lab benchmarking and generating synthetic tabular, time-series, and survival datasets with fairness and privacy metrics.
-
-
-
-- **[Gretel Synthetics](https://github.com)**  
-
-  Open-source Python package for generating privacy-preserving structured and unstructured text datasets using differential privacy and deep generative models.
-
-
-
-- **[MOSTLY AI Synthetic Data SDK (`mostlyai`)](https://github.com)**  
-
-  Open-source Python SDK for local, air-gapped generation of high-fidelity single-table and multi-table synthetic data with built-in quality assurance reports.
-
-
-
-- **[SmartNoise (OpenDP / Microsoft)](https://github.com)**  
-
-  Open-source differential privacy toolkit featuring differentially private synthetic data generators (MWEM, DP-CTGAN, PATE-CTGAN) for mathematically provable privacy.
-
-
-
-- **[Distilabel (Argilla)](https://github.com)**  
-
-  Open-source AI feedback and synthetic data framework for generating, curating, and scoring high-quality LLM instruction, preference (DPO), and RAG datasets.
-
-
-
-- **[Bonito](https://github.com)**  
-
-  Open-source library and model family for converting unannotated enterprise documents and raw text into task-specific synthetic instruction-tuning datasets.
-
-
-
-- **[DataDreamer](https://github.com)**  
-
-  Open-source Python library for prompting, chaining, and generating reproducible synthetic datasets and fine-tuning workflows with LLMs.
-
-
-
-- **[NeMo Curator (NVIDIA)](https://github.com)**  
-
-  Scalable open-source GPU-accelerated data curation and synthetic data generation toolkit for preparing large-scale pretraining and fine-tuning LLM corpora.
-
-
-
-- **[BlenderProc](https://github.com)**  
-
-  Modular open-source procedural Blender pipeline for generating photorealistic synthetic RGB, depth, normal, and segmentation datasets for computer vision.
-
-
-
-- **[Kubric (Google Research)](https://github.com)**  
-
-  Open-source Python framework interfacing with PyBullet and Blender to generate photorealistic multi-object video and 3D scene datasets with dense ground-truth annotations.
-
-
-
-- **[CARLA](https://github.com)**  
-
+- **[CARLA](https://github.com/carla-simulator/carla)** [![GitHub stars](https://img.shields.io/github/stars/carla-simulator/carla?style=social&color=white)](https://github.com/carla-simulator/carla/stargazers)  
   Leading open-source autonomous driving simulator providing realistic urban environments, weather control, and synthetic camera/LiDAR/radar sensor streams.
 
+- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+  Open-source context-aware PII detection, anonymization, and synthetic data replacement engine for text and images.
 
+- **[AugLy (Meta)](https://github.com/facebookresearch/AugLy)** [![GitHub stars](https://img.shields.io/github/stars/facebookresearch/AugLy?style=social&color=white)](https://github.com/facebookresearch/AugLy/stargazers)  
+  Multi-modal data augmentation library across audio, image, text, and video to expand robustness training datasets.
 
-- **[AirSim (Colosseum)](https://github.com)**  
-
-  Open-source simulator for drones, autonomous vehicles, and robotics built on Unreal Engine to capture synthetic multi-sensor telemetry and imagery.
-
-
-
-- **[Unity Perception](https://github.com)**  
-
-  Open-source Unity toolkit enabling domain randomization and automated ground-truth labeling (2D/3D bounding boxes, semantic segmentation) for synthetic vision data.
-
-
-
-- **[Faker](https://github.com)**  
-
-  Ubiquitous open-source Python library (with ports in JS, Ruby, PHP, Java, and Go) for generating localized realistic names, addresses, credit cards, and mock database records.
-
-
-
-- **[Mimesis](https://github.com)**  
-
+- **[Mimesis](https://github.com/lk-geimfari/mimesis)** [![GitHub stars](https://img.shields.io/github/stars/lk-geimfari/mimesis?style=social&color=white)](https://github.com/lk-geimfari/mimesis/stargazers)  
   High-performance open-source Python fake data generator supporting 30+ locales and structured schemas for fast test-database seeding.
 
-
-
-- **[Synthea](https://github.com)**  
-
-  Open-source synthetic patient population simulator generating realistic, longitudinal electronic health records (FHIR, C-CDA, CSV) without exposing real patient PHI.
-
-
-
-- **[Synner / Datanomicon / Neosync](https://github.com)**  
-
+- **[Neosync](https://github.com/nucleuscloud/neosync)** [![GitHub stars](https://img.shields.io/github/stars/nucleuscloud/neosync?style=social&color=white)](https://github.com/nucleuscloud/neosync/stargazers)  
   Open-source developer-first data anonymization and synthetic data orchestration platform for seeding staging databases and CI/CD pipelines safely.
 
+- **[BlenderProc](https://github.com/DLR-RM/BlenderProc)** [![GitHub stars](https://img.shields.io/github/stars/DLR-RM/BlenderProc?style=social&color=white)](https://github.com/DLR-RM/BlenderProc/stargazers)  
+  Modular open-source procedural Blender pipeline for generating photorealistic synthetic RGB, depth, normal, and segmentation datasets for computer vision.
 
+- **[SDV (Synthetic Data Vault)](https://github.com/sdv-dev/SDV)** [![GitHub stars](https://img.shields.io/github/stars/sdv-dev/SDV?style=social&color=white)](https://github.com/sdv-dev/SDV/stargazers)  
+  Leading open-source Python ecosystem (CTGAN, TVAE, GaussianCopula, HMA) for generating single-table, multi-table relational, and sequential synthetic data.
 
-- **[Greenmask](https://github.com)**  
+- **[Synthea](https://github.com/synthetichealth/synthea)** [![GitHub stars](https://img.shields.io/github/stars/synthetichealth/synthea?style=social&color=white)](https://github.com/synthetichealth/synthea/stargazers)  
+  Open-source synthetic patient population simulator generating realistic, longitudinal electronic health records (FHIR, C-CDA, CSV) without exposing real patient PHI.
 
+- **[Distilabel (Argilla)](https://github.com/argilla-io/distilabel)** [![GitHub stars](https://img.shields.io/github/stars/argilla-io/distilabel?style=social&color=white)](https://github.com/argilla-io/distilabel/stargazers)  
+  Open-source AI feedback and synthetic data framework for generating, curating, and scoring high-quality LLM instruction, preference (DPO), and RAG datasets.
+
+- **[Kubric (Google Research)](https://github.com/google-research/kubric)** [![GitHub stars](https://img.shields.io/github/stars/google-research/kubric?style=social&color=white)](https://github.com/google-research/kubric/stargazers)  
+  Open-source Python framework interfacing with PyBullet and Blender to generate photorealistic multi-object video and 3D scene datasets with dense ground-truth annotations.
+
+- **[NeMo Curator (NVIDIA)](https://github.com/NVIDIA/NeMo-Curator)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Curator?style=social&color=white)](https://github.com/NVIDIA/NeMo-Curator/stargazers)  
+  Scalable open-source GPU-accelerated data curation and synthetic data generation toolkit for preparing large-scale pretraining and fine-tuning LLM corpora.
+
+- **[Greenmask](https://github.com/GreenmaskIO/greenmask)** [![GitHub stars](https://img.shields.io/github/stars/GreenmaskIO/greenmask?style=social&color=white)](https://github.com/GreenmaskIO/greenmask/stargazers)  
   Open-source PostgreSQL database anonymization, subsetting, and synthetic data generation utility ensuring referential integrity for non-production environments.
 
+- **[YData Synthetic](https://github.com/ydataai/ydata-synthetic)** [![GitHub stars](https://img.shields.io/github/stars/ydataai/ydata-synthetic?style=social&color=white)](https://github.com/ydataai/ydata-synthetic/stargazers)  
+  Open-source library offering deep generative models (WGAN-GP, DoppelGANger, TimeGAN, CTGAN) for synthesizing tabular and multivariate time-series data.
 
+- **[CTGAN](https://github.com/sdv-dev/CTGAN)** [![GitHub stars](https://img.shields.io/github/stars/sdv-dev/CTGAN?style=social&color=white)](https://github.com/sdv-dev/CTGAN/stargazers)  
+  Open-source conditional tabular GANs and TVAE implementation for modeling and sampling complex tabular data distributions.
 
-### Additional Strong Open-Source Options
+- **[DataDreamer](https://github.com/datadreamer-dev/DataDreamer)** [![GitHub stars](https://img.shields.io/github/stars/datadreamer-dev/DataDreamer?style=social&color=white)](https://github.com/datadreamer-dev/DataDreamer/stargazers)  
+  Open-source Python library for prompting, chaining, and generating reproducible synthetic datasets and fine-tuning workflows with LLMs.
 
+- **[Unity Perception](https://github.com/Unity-Technologies/com.unity.perception)** [![GitHub stars](https://img.shields.io/github/stars/Unity-Technologies/com.unity.perception?style=social&color=white)](https://github.com/Unity-Technologies/com.unity.perception/stargazers)  
+  Open-source Unity toolkit enabling domain randomization and automated ground-truth labeling (2D/3D bounding boxes, semantic segmentation) for synthetic vision data.
 
+- **[Bonito](https://github.com/BatsResearch/bonito)** [![GitHub stars](https://img.shields.io/github/stars/BatsResearch/bonito?style=social&color=white)](https://github.com/BatsResearch/bonito/stargazers)  
+  Open-source library and model family for converting unannotated enterprise documents and raw text into task-specific synthetic instruction-tuning datasets.
 
-- **[Ragas (Synthetic Testset Generation)](https://github.com)** for automatically generating diverse, multi-hop synthetic question-answer evaluation datasets from documents for RAG pipelines.
+- **[MOSTLY AI Synthetic Data SDK (`mostlyai`)](https://github.com/mostly-ai/mostlyai)** [![GitHub stars](https://img.shields.io/github/stars/mostly-ai/mostlyai?style=social&color=white)](https://github.com/mostly-ai/mostlyai/stargazers)  
+  Open-source Python SDK for local, air-gapped generation of high-fidelity single-table and multi-table synthetic data with built-in quality assurance reports.
 
-- **[DeepEval (Synthesizer)](https://github.com)** for open-source LLM evaluation featuring synthetic goldens generation with controllable evolution and context grounding.
+- **[SynthCity](https://github.com/vanderschaarlab/synthcity)** [![GitHub stars](https://img.shields.io/github/stars/vanderschaarlab/synthcity?style=social&color=white)](https://github.com/vanderschaarlab/synthcity/stargazers)  
+  Comprehensive open-source library from the van der Schaar Lab benchmarking and generating synthetic tabular, time-series, and survival datasets with fairness and privacy metrics.
 
-- **[AugLy (Meta)](https://github.com)** for multi-modal data augmentation across audio, image, text, and video to expand robustness training datasets.
+- **[Gretel Synthetics](https://github.com/gretelai/gretel-synthetics)** [![GitHub stars](https://img.shields.io/github/stars/gretelai/gretel-synthetics?style=social&color=white)](https://github.com/gretelai/gretel-synthetics/stargazers)  
+  Open-source Python package for generating privacy-preserving structured and unstructured text datasets using differential privacy and deep generative models.
 
-- **[Albumentations](https://github.com)** for fast, flexible open-source image augmentation pipelines generating synthetic visual variations for computer vision.
+- **[AirSim (Colosseum)](https://github.com/CodexLabsLLC/Colosseum)** [![GitHub stars](https://img.shields.io/github/stars/CodexLabsLLC/Colosseum?style=social&color=white)](https://github.com/CodexLabsLLC/Colosseum/stargazers)  
+  Open-source simulator for drones, autonomous vehicles, and robotics built on Unreal Engine to capture synthetic multi-sensor telemetry and imagery.
 
-- **[PostgreSQL Anonymizer](https://gitlab.com)** for declarative dynamic masking, fake data substitution, and static anonymization directly inside PostgreSQL.
+- **[SmartNoise (OpenDP / Microsoft)](https://github.com/opendp/smartnoise-sdk)** [![GitHub stars](https://img.shields.io/github/stars/opendp/smartnoise-sdk?style=social&color=white)](https://github.com/opendp/smartnoise-sdk/stargazers)  
+  Open-source differential privacy toolkit featuring differentially private synthetic data generators (MWEM, DP-CTGAN, PATE-CTGAN) for mathematically provable privacy.
+
+### 🧩 Additional Non-GitHub Open-Source Options
+
+- **[PostgreSQL Anonymizer](https://gitlab.com/dalibo/postgresql_anonymizer)** for declarative dynamic masking, fake data substitution, and static anonymization directly inside PostgreSQL.
 
 
 
@@ -341,10 +245,27 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
 1. Fork the repo.
 
 2. Add/edit entries in `README.md` (follow existing format).
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Synthetic-Data-Generation&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Synthetic-Data-Generation&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Synthetic-Data-Generation&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Synthetic-Data-Generation&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Synthetic-Data-Generation**! If you found this curated resource helpful for your AI, data engineering, or privacy-preserving workflows, please consider:
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing new tools, papers, or benchmarks
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buying me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007)** to support ongoing curation and maintenance!
